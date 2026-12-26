@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "artschi-factory",
+  "version": "0.1.0",
+  "description": "Skills solely for Artschi, my AR shooter.",
+  "author": {
+    "name": "rico.exe"
+  }
+}
