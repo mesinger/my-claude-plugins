@@ -1,0 +1,8 @@
+{
+  "app": {
+    "name": "Orders",
+    "theme": { "darkMode": true }
+  },
+  "server": { "port": 8080 },
+  "logging": { "level": "INFO" }
+}
