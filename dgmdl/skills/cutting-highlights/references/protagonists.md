@@ -12,3 +12,4 @@ The people who appear in the show, each with their folder key.
 - Thomas Maurer: `thomas-maurer`
 - Ilona Maurer: `ilona-maurer`
 - Heinz Novak: `novak`
+- Otto Schindel: `schindel`
